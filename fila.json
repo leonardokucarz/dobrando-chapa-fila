@@ -317,6 +317,28 @@
       "publicado_em": null,
       "erro": null,
       "obs": "horário trocado em 27/11 11h3x a pedido do Leonardo (cartola 12h00, canal errado 19h30); o id manteve o horário antigo"
+    },
+    {
+      "id": "2026-11-30_12h00_linha-neutra",
+      "quando": "2026-11-30T12:00:00-03:00",
+      "tipo": "reel",
+      "status": "aprovado",
+      "video": "m/2026-11-30_12h00_linha-neutra-2fe2b7/reel.mp4",
+      "capa": "m/2026-11-30_12h00_linha-neutra-2fe2b7/capa.jpg",
+      "story": null,
+      "legenda": "Linha neutra na dobra de chapa: ela quase nunca fica no meio, e é ela que define o planificado.\n\nNa dobra, o lado de fora estica e o de dentro encolhe. A linha neutra é a camada que não muda de tamanho. A posição dela é o fator K.\nPra definir: compare o raio interno com a espessura e pegue o K de partida (referência, dobra no ar): raio menor que a espessura, cerca de 0,33 a 0,40; de 1 a 3 espessuras, 0,40 a 0,45; acima de 3, cerca de 0,50.\nPra acertar de verdade: dobra de teste no mesmo material, mede as abas e calcula o K da sua máquina.\n\nQual K você usa aí?\n\n#dobradeira #dobradechapa #fatork #planificado #caldeiraria",
+      "comentario": "Conta do teste em 90°: arco = corte − aba 1 − aba 2 + 2 × (raio + espessura). K = (arco ÷ 1,5708 − raio) ÷ espessura. No exemplo do vídeo (aço 2 mm, V16): corte 60,0, abas 31,9 e 31,9 por fora, raio 2,6 → K ≈ 0,42. Os valores da tabela são referência; o teste no seu material manda.",
+      "sugestao_story": "Quiz: \"Onde fica a linha neutra numa dobra de raio fechado?\". Opções: \"No meio da chapa\" / \"Mais pra dentro\" (certa) / \"Mais pra fora\".",
+      "trial": null,
+      "origem": "posts/2026-11-30_12h00_linha-neutra",
+      "duracao_s": 49.2,
+      "criado_em": "2026-11-30T11:22:19-03:00",
+      "tentativas": 0,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "obs": null
     }
   ]
 }
