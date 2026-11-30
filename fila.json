@@ -339,6 +339,28 @@
       "publicado_em": null,
       "erro": null,
       "obs": null
+    },
+    {
+      "id": "2026-11-30_19h30_carreta-graneleira",
+      "quando": "2026-11-30T19:30:00-03:00",
+      "tipo": "reel",
+      "status": "aprovado",
+      "video": "m/2026-11-30_19h30_carreta-graneleira-30e1e2/reel.mp4",
+      "capa": "m/2026-11-30_19h30_carreta-graneleira-30e1e2/capa.jpg",
+      "story": null,
+      "legenda": "Carreta graneleira: quais peças saem da dobradeira?\n\nAs travessas (perfil U) e a perimetral (perfil C) são de chapa dobrada. A cabeceira e a caixa de rancho também saem de chapa de aço.\nA longarina não: é viga I soldada de chapas planas. E em muito modelo novo as tampas são de alumínio extrudado e os para-lamas, de plástico.\nNo aço de alta resistência o raio mínimo cresce: cerca de 1,2× a espessura no aço de 700 MPa e 3,5× no de 960 MPa (referência do fabricante do aço, chapa de 3 a 6 mm).\n\nQual peça de carreta você mais dobra aí?\n\n#dobradeira #dobradechapa #implementorodoviario #graneleiro #caldeiraria",
+      "comentario": "Depende do fabricante e do modelo. Fontes: catálogo de graneleiro da Facchini (travessas e perfil lateral em C, frontal em chapa de aço, para-lamas plásticos), folder e manual da Randon (tampas de alumínio extrudado, caixa de rancho em chapa de aço carbono), dissertação da UFRGS sobre graneleiro de 3 eixos (longarina em viga I soldada) e tabela de dobra da SSAB (raio mínimo a 90°: 1,2×t no 700 MC e 3,5×t no 960 MC).",
+      "sugestao_story": "Quiz: \"A longarina da carreta graneleira é dobrada?\". Opções: \"Sim, é perfil dobrado\" / \"Não, é viga soldada\" (certa).",
+      "trial": null,
+      "origem": "posts/2026-11-30_19h30_carreta-graneleira",
+      "duracao_s": 47.0,
+      "criado_em": "2026-11-30T17:02:47-03:00",
+      "tentativas": 0,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "obs": null
     }
   ]
 }
