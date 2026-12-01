@@ -361,6 +361,28 @@
       "publicado_em": null,
       "erro": null,
       "obs": null
+    },
+    {
+      "id": "2026-12-01_19h30_dobra-nao-automatiza",
+      "quando": "2026-12-01T19:30:00-03:00",
+      "tipo": "reel",
+      "status": "aprovado",
+      "video": "m/2026-12-01_19h30_dobra-nao-automatiza-ff9e6a/reel.mp4",
+      "capa": "m/2026-12-01_19h30_dobra-nao-automatiza-ff9e6a/capa.jpg",
+      "story": null,
+      "legenda": "Dobradeira: por que a dobra ainda não é automática?\n\nO laser corta a chapa inteira sozinho, e as peças chegam na dobra mais rápido do que dá pra dobrar.\nSó que o dobrador pega, encosta nos dedos, acompanha a aba subindo, vira a peça e mede o ângulo sem nem pensar. Pro braço robótico, cada um desses gestos vira garra, estação de troca de pegada, medidor de ângulo e programa. E muda tudo a cada peça nova.\n\nNa sua fábrica tem braço robótico na dobra? Sim ou não?\n\n#dobradeira #dobradechapa #caldeiraria #automacaoindustrial #metalurgica",
+      "comentario": "Ângulos do vídeo são exemplo. Fontes: IFR World Robotics (Brasil com cerca de 20 robôs industriais a cada 10 mil trabalhadores, 13 fora das montadoras; média mundial acima de 130), patentes de célula robotizada de dobra (braço acompanhando a aba no tempo da prensa: US 4.989.444 e US 7.007.530) e The Fabricator (espessura e escoamento mudando o ângulo; troca de pegada nas células). Qual desses 5 é o mais difícil de ensinar pra um braço robótico?",
+      "sugestao_story": "Enquete (à mão no app): \"Na sua fábrica tem braço robótico na dobra?\". Opções: \"Sim\" / \"Ainda não\".",
+      "trial": null,
+      "origem": "posts/2026-12-01_19h30_dobra-nao-automatiza",
+      "duracao_s": 56.0,
+      "criado_em": "2026-12-01T17:02:32-03:00",
+      "tentativas": 0,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "obs": null
     }
   ]
 }
