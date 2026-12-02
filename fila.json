@@ -383,6 +383,28 @@
       "publicado_em": null,
       "erro": null,
       "obs": null
+    },
+    {
+      "id": "2026-12-02_19h30_risco-dentro-fora",
+      "quando": "2026-12-02T19:30:00-03:00",
+      "tipo": "reel",
+      "status": "aprovado",
+      "video": "m/2026-12-02_19h30_risco-dentro-fora-04b313/reel.mp4",
+      "capa": "m/2026-12-02_19h30_risco-dentro-fora-04b313/capa.jpg",
+      "story": null,
+      "legenda": "Riscou o inox na dobra? O lado do risco diz qual ferramenta olhar.\n\nAntes de culpar a chapa, repare de que lado saiu o risco.\n• Na face de FORA (duas linhas paralelas à dobra): a culpa é do ombro da matriz, onde a chapa escorrega na hora de dobrar. É o caso mais comum — resolve com ombro de raio maior ou uma película de 0,3 a 1 mm.\n• Na face de DENTRO (no raio interno): é a ponta do punção, quando está áspera, gasta ou com força demais. Limpe e alise a ponta, ou use uma ponta de raio maior.\n\nO lado do risco já aponta a ferramenta certa pra mexer — e você para de perder tempo na peça errada.\n\nReferência: ADH, Wila e Amada.\n\nE o seu: dentro ou fora?\n\n#dobradeira #dobradechapa #inox #serralheria #metalurgia",
+      "comentario": "Dica de bancada: passe a unha de leve na peça. Se o risco está na face de FORA, é o ombro da matriz (limpe, lixe o ombro ou ponha película). Se está na face de DENTRO, no vinco da dobra, é a ponta do punção. De que lado tá o seu?",
+      "sugestao_story": "Enquete: \"Seu risco no inox costuma aparecer...\" → opções DENTRO / FORA.\nNo quadro seguinte, revele: FORA (ombro da matriz) é o mais comum; DENTRO é a ponta do punção. Link/chamada pro Reels.",
+      "trial": null,
+      "origem": "posts/2026-12-02_19h30_risco-dentro-fora",
+      "duracao_s": 43.0,
+      "criado_em": "2026-12-02T12:32:16-03:00",
+      "tentativas": 0,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "obs": null
     }
   ]
 }
