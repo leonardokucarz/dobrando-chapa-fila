@@ -410,7 +410,7 @@
       "id": "2026-12-07_esmaga-folga",
       "quando": "2026-12-07T23:15:00-03:00",
       "tipo": "reel",
-      "status": "aguardando_ok",
+      "status": "publicado",
       "video": "m/2026-12-07_esmaga-folga-576d35/reel.mp4",
       "capa": "m/2026-12-07_esmaga-folga-576d35/capa.jpg",
       "story": null,
@@ -422,11 +422,11 @@
       "duracao_s": 43.6,
       "criado_em": "2026-12-07T22:50:21-03:00",
       "tentativas": 0,
-      "media_id": null,
-      "permalink": null,
-      "publicado_em": null,
+      "media_id": "17896358274687051",
+      "permalink": "https://www.instagram.com/reel/Dgq3knPJHBU/",
+      "publicado_em": "2026-12-07T22:55:30-03:00",
       "erro": null,
-      "obs": null
+      "obs": "publicado à mão"
     }
   ]
 }
