@@ -405,6 +405,28 @@
       "publicado_em": null,
       "erro": null,
       "obs": null
+    },
+    {
+      "id": "2026-12-07_esmaga-folga",
+      "quando": "2026-12-07T23:15:00-03:00",
+      "tipo": "reel",
+      "status": "aguardando_ok",
+      "video": "m/2026-12-07_esmaga-folga-576d35/reel.mp4",
+      "capa": "m/2026-12-07_esmaga-folga-576d35/capa.jpg",
+      "story": null,
+      "legenda": "Quebrou punção ou matriz na dobra? Antes de culpar a força, veja se você não esmagou a chapa.\n\nNa dobra no ar, o fundo tem que sobrar uma folga ≈ espessura da chapa. Quando você seleciona a matriz ou o canal errado no programa, essa folga some e a chapa é esmagada contra o fundo do canal.\nEm peça curta toda a carga concentra num trecho — e a matriz de parede fina da multi V costuma trincar antes do punção.\nAntes de dobrar pra valer: desça até o fim do curso e tente passar a própria chapa na fresta entre punção e matriz. Entrou folgada, dobra tranquilo. Raspou, revise o programa.\n\nVocê faz o teste da folga? SIM ou NÃO\n\n#dobradeira #dobradechapa #ferramental #matrizmultiv #metalurgia",
+      "comentario": "Teste da folga na bancada: sem chapa, desça o avental até o fim do curso e trave o pedal. Pegue um retalho da própria chapa e passe na fresta entre punção e matriz. Entrou com folguinha → programa certo. Raspou ou não entrou → canal/matriz errada, altura de ferramenta ou Y errados; corrija antes de prensar. Faz esse teste aí?",
+      "sugestao_story": "Enquete: \"Você já quebrou matriz esmagando a chapa?\" → SIM / NUNCA.\nNo quadro seguinte, mostrar a fresta da folga (a chapa entrando) e chamar pro Reels.",
+      "trial": null,
+      "origem": "posts/_rascunho_esmaga-folga",
+      "duracao_s": 43.6,
+      "criado_em": "2026-12-07T22:50:21-03:00",
+      "tentativas": 0,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "obs": null
     }
   ]
 }
