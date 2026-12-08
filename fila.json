@@ -427,6 +427,28 @@
       "publicado_em": "2026-12-07T22:55:30-03:00",
       "erro": null,
       "obs": "publicado à mão"
+    },
+    {
+      "id": "2026-12-08_12h00_retracao-encosto",
+      "quando": "2026-12-08T12:00:00-03:00",
+      "tipo": "reel",
+      "status": "aprovado",
+      "video": "m/2026-12-08_12h00_retracao-encosto-93da62/reel.mp4",
+      "capa": "m/2026-12-08_12h00_retracao-encosto-93da62/capa.jpg",
+      "story": null,
+      "legenda": "Castanha do encosto estourou? Uma das principais causas é dobrar aba negativa sem a retração.\n\nQuando a aba já dobrada fica pra baixo da matriz, encostada no dedo, a chapa sobe na dobra e empurra o dedo pra trás e pra cima. Essa força vai direto pras castanhas das guias lineares do encosto: as frágeis estouram e soltam as esferas. E a peça ainda pode entortar.\n• Com a retração, o avental prende a chapa no ponto de aperto, o encosto recua e a aba sobe livre.\n• No comando você define quanto o encosto recua (ex.: 10 mm) e em que posição do avental o recuo começa.\n\nTem aba negativa? Usa sempre a retração.\n\nReferência: NiaBend (função Retração) e Delem.\n\nJá estourou castanha aí: sim ou não?\n\n#dobradeira #dobradechapa #metalurgia #caldeiraria #manutencaoindustrial",
+      "comentario": "Dica de bancada: antes de rodar uma peça com aba negativa, confira no programa se a retração está ligada naquela dobra. O recuo precisa ser maior do que a aba anda pra trás durante a dobra (no NiaBend o padrão é 10 mm), e só pode começar depois que o avental prendeu a chapa. E se a castanha já está com folga ou fazendo barulho, troque antes que ela estoure. Você usa retração em toda dobra com aba negativa?",
+      "sugestao_story": "Enquete: \"Você usa a retração do encosto em dobra com aba negativa?\" → opções SIM, SEMPRE / NÃO SABIA.\nNo quadro seguinte: sem retração, a aba empurra o dedo e a força vai pras castanhas (estouram, soltam as esferas, a peça entorta). Com retração, o avental prende, o encosto recua e a aba sobe livre. Link/chamada pro Reels.",
+      "trial": null,
+      "origem": "posts/2026-12-08_12h00_retracao-encosto",
+      "duracao_s": 43.9,
+      "criado_em": "2026-12-08T10:45:32-03:00",
+      "tentativas": 0,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "obs": null
     }
   ]
 }
