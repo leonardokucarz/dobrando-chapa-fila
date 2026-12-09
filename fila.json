@@ -449,6 +449,28 @@
       "publicado_em": null,
       "erro": null,
       "obs": null
+    },
+    {
+      "id": "2026-12-09_raio-puncao-fundo",
+      "quando": "2026-12-09T13:15:00-03:00",
+      "tipo": "reel",
+      "status": "aguardando_ok",
+      "video": "m/2026-12-09_raio-puncao-fundo-7c1e69/reel.mp4",
+      "capa": "m/2026-12-09_raio-puncao-fundo-7c1e69/capa.jpg",
+      "story": null,
+      "legenda": "Raio da dobra é igual ao raio do punção? Na dobra ao ar, não.\n\nNo ar, a chapa só toca em 3 pontos (os dois ombros da matriz e a ponta do punção), e é a rigidez dela que forma o raio: no aço ele sai perto de 16% da abertura do V. Na V10 com chapa de 1,2 mm dá uns 1,6 mm, mesmo com ponta R 0,8.\nA ponta R 0,8 é padrão porque facilita a dobra no risco. Ponta de raio grande dura mais, mas aí quem posiciona a chapa é o encosto traseiro, e ele tem que ser preciso.\nQuer o raio da ponta na peça? Dobra ao fundo: no fim da descida sobra só a espessura da chapa entre punção e matriz, a peça copia o perfil, e quanto mais força, menos retorno. Vale pra máquina antiga, sem parada precisa do avental, e pra peça padronizada de alta tiragem.\n\nValores de referência: confirme com dobra de teste. Manda pra quem opera a dobradeira.\n\nAí vocês dobram mais no ar ou ao fundo?\n\n#dobradeira #dobradechapa #metalurgia #caldeiraria #ferramental",
+      "comentario": "Detalhe de bancada: na dobra ao ar, a ponta do punção pode chegar perto do raio natural da dobra (no aço, uns 16% do V), sem passar dele. Ponta fina demais pra espessura (menos de uns 63% da chapa) vinca a peça em vez de dobrar. Na dobra ao fundo, o ângulo do punção tem que ser igual ou menor que o da matriz, e a força sobe de 3 a 5 vezes a da dobra ao ar. V largo demais é o jeito mais comum de forçar a máquina tentando fechar o ângulo: confira a tabela da matriz e a capacidade da prensa antes de apertar. Você já precisou dobrar ao fundo?",
+      "sugestao_story": "Enquete: \"Na dobra ao ar, o raio da peça sai igual ao da ponta do punção?\" → opções SIM / NÃO.\nNo quadro seguinte: no ar a chapa toca em 3 pontos e o raio sai perto de 16% do V (V10 e chapa de 1,2 mm: uns 1,6 mm, com ponta R 0,8). Pra peça copiar a ponta, só dobrando ao fundo (mais força, menos retorno). Link/chamada pro Reels.",
+      "trial": null,
+      "origem": "posts/2026-12-10_19h30_raio-puncao-fundo",
+      "duracao_s": 55.2,
+      "criado_em": "2026-12-09T12:40:53-03:00",
+      "tentativas": 0,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "obs": null
     }
   ]
 }
