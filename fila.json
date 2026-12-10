@@ -474,6 +474,28 @@
       "erro": null,
       "obs": "publicado à mão",
       "arquivos_apagados": "2026-12-09T12:46:26-03:00"
+    },
+    {
+      "id": "2026-12-10_12h00_mesa-centrada-larga",
+      "quando": "2026-12-10T12:00:00-03:00",
+      "tipo": "reel",
+      "status": "aprovado",
+      "video": "m/2026-12-10_12h00_mesa-centrada-larga-bf7bd3/reel.mp4",
+      "capa": "m/2026-12-10_12h00_mesa-centrada-larga-bf7bd3/capa.jpg",
+      "story": null,
+      "legenda": "Mesa centrada ou mesa larga? Depende do que você dobra.\n\nNa mesa larga, aba comprida virada pra baixo pode bater no tampo antes de a peça assentar: aqui a aba de 150 mm encostou na mesa com a peça ainda 63 mm acima da matriz.\nNa mesa centrada, a mesa é estreita e a aba tem espaço pra descer pelo lado. Em perfil complexo, isso evita colisão. Em troca, a matriz tem que ser centrada, no eixo do punção, e cada espessura pede a sua.\nJá a mesa larga aceita matriz multi V: um bloco com vários canais. Deslocando ou girando o bloco, uma ferramenta só dobra várias espessuras.\n\nPerfil complexo e padronizado: mesa centrada. Espessura que muda toda hora: mesa larga, com melhor custo-benefício. A aba bateu na larga? Calço ou matriz mais alta também resolvem.\n\nA mesa centrada do vídeo é desenhada para comparar: confira as medidas da sua máquina. Manda pra quem vai escolher a dobradeira.\n\nNa sua oficina a dobradeira é de mesa centrada ou larga?\n\n#dobradeira #dobradechapa #metalurgia #caldeiraria #ferramental",
+      "comentario": "Detalhe de bancada: na mesa larga, a aba virada pra baixo bate quando é mais comprida que a altura da matriz (aqui, aba de 150 mm numa matriz de 85 mm). Às vezes inverter a ordem das dobras resolve; nessa peça não, porque as duas abas têm 150 mm. Na multi V, trocar de espessura é deslocar ou girar o bloco e realinhar o canal com o punção: confira com uma dobra de teste antes de produzir. Na centrada, cada espessura pede uma matriz própria, centrada com o punção. O que pesa mais na sua oficina: trocar matriz ou realinhar a multi V?",
+      "sugestao_story": "Enquete: \"Sua dobradeira é de mesa centrada ou larga?\" → opções CENTRADA / LARGA.\nNo quadro seguinte: na larga, a aba de 150 mm bateu na mesa com a peça 63 mm acima da matriz; na centrada, a aba desce pelo lado. Centrada: perfil complexo e padronizado (uma matriz por espessura). Larga: espessura que muda toda hora (multi V, melhor custo-benefício). Link/chamada pro Reels.",
+      "trial": null,
+      "origem": "posts/2026-12-10_12h00_mesa-centrada-larga",
+      "duracao_s": 48.9,
+      "criado_em": "2026-12-10T10:56:35-03:00",
+      "tentativas": 0,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "obs": null
     }
   ]
 }
