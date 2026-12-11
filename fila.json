@@ -497,6 +497,28 @@
       "erro": null,
       "obs": "publicado à mão",
       "arquivos_apagados": "2026-12-11T08:13:19-03:00"
+    },
+    {
+      "id": "2026-12-11_12h00_tres-desafios",
+      "quando": "2026-12-11T12:00:00-03:00",
+      "tipo": "reel",
+      "status": "aprovado",
+      "video": "m/2026-12-11_12h00_tres-desafios-28948d/reel.mp4",
+      "capa": "m/2026-12-11_12h00_tres-desafios-28948d/capa.jpg",
+      "story": null,
+      "legenda": "Os 3 desafios pra dobrar uma peça, e o que resolve cada um.\n\n1. Posição do avental. Na dobra no ar, quem define o ângulo é a descida do punção no V. O comando CNC calcula essa posição (o eixo Y) pelo ângulo, pelo material, pela espessura e pela matriz. No vídeo, a 1ª dobra de um perfil Zeta: SAE 1008, 2 mm, matriz V20 → Y 189,10 mm.\n\n2. Colisão. Dependendo da ordem das dobras, a peça bate no punção ou na máquina. No simulador de dobra, você vê a peça em cada dobra antes de pegar na chapa e escolhe a ordem que passa. As duas sequências do vídeo são simulações reais do mesmo perfil no NiaBend: numa, a 6ª dobra toca o punção; na outra, as 8 operações passam.\n\n3. O mesmo ângulo de ponta a ponta. Com a força, o avental e a mesa cedem, e o meio da peça sai com o ângulo mais aberto. Os eixos Y1 e Y2 acertam cada lado do avental, e a mesa de compensação levanta o meio.\n\nNo vídeo a flecha está ampliada para dar para ver, e os ângulos ao longo da peça são ilustrativos.\n\nManda pra quem tá começando na dobradeira.\n\nQual desses três mais te dá trabalho na oficina?\n\n#dobradeira #dobradechapa #metalurgia #caldeiraria #cnc",
+      "comentario": "Detalhe de bancada: o Y que o CNC calcula já conta com a volta elástica. Na simulação do vídeo, a chapa chega a 88,3° com o punção embaixo e abre para 90,0° quando ele sobe. Se na máquina o ângulo sair diferente (lote de material, matriz gasta), o certo é corrigir no programa, na correção de ângulo da dobra, e não no olho.\nRepara também na ordem que passa: a 1ª operação dobra o meio da peça a 150° e a última volta pra 180°. É uma dobra de processo, igual nas duas ordens; o que muda é a sequência das outras seis dobras.\nQual desses três mais te pega: posição, colisão ou ângulo no meio?",
+      "sugestao_story": "Enquete: \"Qual desses mais te dá trabalho na dobradeira?\" → opções POSIÇÃO DO AVENTAL / COLISÃO / ÂNGULO NO MEIO.\nNo quadro seguinte: 1) posição do avental → o CNC calcula o Y pelo material, espessura e matriz; 2) colisão → o simulador mostra cada dobra e a ordem que passa; 3) ângulo no comprimento → Y1/Y2 acertam os lados e a mesa de compensação levanta o meio. Link/chamada pro Reels.",
+      "trial": null,
+      "origem": "posts/2026-12-11_12h00_tres-desafios",
+      "duracao_s": 53.8,
+      "criado_em": "2026-12-11T10:33:15-03:00",
+      "tentativas": 0,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "obs": null
     }
   ]
 }
