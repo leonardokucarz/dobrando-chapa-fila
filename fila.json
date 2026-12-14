@@ -520,6 +520,28 @@
       "erro": null,
       "obs": "publicado pela rotina das 12h00 em 11/12 (12:00:40). O push da rotina falhou (403: o app do GitHub do Claude não está instalado neste repositório); registro corrigido do PC em 14/12. O comentário fixado não saiu (a rotina não achou o media_id).",
       "arquivos_apagados": "2026-12-14T09:21:12-03:00"
+    },
+    {
+      "id": "2026-12-14_12h00_fissura-raio",
+      "quando": "2026-12-14T12:00:00-03:00",
+      "tipo": "reel",
+      "status": "aprovado",
+      "video": "m/2026-12-14_12h00_fissura-raio-b3f738/reel.mp4",
+      "capa": "m/2026-12-14_12h00_fissura-raio-b3f738/capa.jpg",
+      "story": null,
+      "legenda": "Fissura no raio externo da dobra? Confere o canal.\n\nNa dobra, o lado de dentro da chapa comprime e o lado de fora estica. Quanto mais estreito o canal, mais fechado sai o raio e mais o lado de fora estica. Quando essa tração passa do limite de resistência do material, ele rompe e abre a fissura no raio externo.\n\nNo vídeo, aço de 4 mm: no V16 (4 vezes a espessura), o raio interno sai com uns 2,6 mm e abre a fissura. No V32 (8 vezes), sai com uns 5,1 mm: o lado de fora estica menos e a peça dobra sem fissura.\n\nPra escolher o canal (a abertura do V):\n• chapa abaixo de 3 mm: V de 5 a 9 vezes a espessura (2 mm → V10 a V18)\n• de 3 mm pra cima: V de 8 a 12 vezes a espessura (4 mm → V32 a V48)\n\nNo aço carbono, na dobra no ar, o raio interno sai perto de 16% do V. São valores de referência: confirme com uma dobra de teste. No vídeo, a fissura está ampliada pra dar pra ver.\n\nSalva pra consultar e manda pra quem opera dobradeira.\n\nJá apareceu fissura assim na sua oficina? Em que material?\n\n#dobradeira #dobradechapa #metalurgia #caldeiraria #ferramental",
+      "comentario": "Detalhe de bancada: na dobra no ar, o raio interno do aço carbono sai perto de 16% da abertura do V. Na chapa de 4 mm do vídeo, o V16 dá raio de uns 2,6 mm (0,6 vez a espessura) e o V32, uns 5,1 mm (1,3 vez). Seguindo a regra, o raio fica entre 1,3 e 1,9 vez a espessura de 3 mm pra cima, e entre 0,8 e 1,4 vez abaixo de 3 mm. Canal estreito também pede mais força: no V16, a chapa de 4 mm exige o dobro da força do V32. Outras coisas que puxam a fissura: linha de dobra paralela ao sentido de laminação, rebarba do corte virada pra fora da dobra e material mais duro, como aço de alta resistência e alumínio temperado, que pede raio maior (confira o raio mínimo na ficha do fornecedor). E canal maior também tem custo: pede aba mínima maior e dá mais retorno elástico. Qual canal você usa pra chapa de 4 mm?",
+      "sugestao_story": "Enquete: \"Já apareceu fissura do lado de fora da dobra?\" → opções JÁ APARECEU / NUNCA.\nNo quadro seguinte: na dobra, o lado de fora estica; canal estreito = raio fechado = estica mais; se a tração passa do limite de resistência, o material rompe. Regra da abertura do V: chapa abaixo de 3 mm → 5 a 9 × a espessura; de 3 mm pra cima → 8 a 12 × (4 mm → V32 a V48). Link/chamada pro Reels.",
+      "trial": null,
+      "origem": "posts/2026-12-14_12h00_fissura-raio",
+      "duracao_s": 48.8,
+      "criado_em": "2026-12-14T11:28:38-03:00",
+      "tentativas": 0,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "obs": null
     }
   ]
 }
