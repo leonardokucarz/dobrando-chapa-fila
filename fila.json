@@ -548,9 +548,9 @@
       "id": "2026-12-15_12h00_laminacao",
       "quando": "2026-12-15T12:00:00-03:00",
       "tipo": "reel",
-      "status": "aprovado",
-      "video": "m/2026-12-15_12h00_laminacao-a12f6f/reel.mp4",
-      "capa": "m/2026-12-15_12h00_laminacao-a12f6f/capa.jpg",
+      "status": "publicado",
+      "video": null,
+      "capa": null,
       "story": null,
       "legenda": "Duas dobras iguais na mesma peça, e cada uma pede uma correção? Olha o sentido da laminação.\n\nNa laminação, a chapa passa entre os rolos, afina, e os grãos do aço se alongam no sentido em que ela corre. Na laminada a quente, o próprio calor refaz boa parte dos grãos. Na laminada a frio, eles ficam mais alongados.\n\nPor isso, a chapa não resiste igual nos dois sentidos. A dobra paralela aos grãos volta de um jeito, e a perpendicular volta de outro. Com o avental parando na mesma posição, uma fecha em 90° e a outra pode ficar em 91°, por exemplo.\n\nNa máquina:\n• marque o sentido da laminação na chapa\n• teste uma dobra em cada sentido e meça as duas\n• ponha a correção em cada dobra, não na peça inteira\n• se a peça for girada no corte, confira de novo: as correções trocam de dobra\n\n90° e 91° são um exemplo. Qual sentido volta mais depende do aço, então vale medir. E como cada chapa volta de um jeito, o desenho precisa de tolerância no ângulo (±0,5°, por exemplo).\n\nNo vídeo, os grãos e a redução de espessura estão ampliados pra dar pra ver.\n\nSalva pra consultar e manda pra quem opera dobradeira.\n\nVocê corrige o ângulo dobra por dobra ou na peça inteira?\n\n#dobradeira #dobradechapa #metalurgia #caldeiraria #laminacao",
       "comentario": "Detalhe de bancada: na chapa de 2,5 mm do vídeo, num V20, descer 0,1 mm a mais fecha perto de 1°. Por isso a correção de cada sentido é pequena, mas aparece no ângulo. A laminada a frio comercial costuma passar por recozimento depois da laminação, só que a diferença entre os sentidos continua. Se as duas dobras precisam sair iguais, dá pra girar a peça 45° no corte: as duas ficam no mesmo ângulo em relação aos grãos e tendem a pedir a mesma correção. Gasta mais chapa, então vale pra peça com tolerância apertada. E em raio pequeno, a dobra paralela aos grãos é a que trinca primeiro. No seu comando, você salva a correção por dobra?",
@@ -560,11 +560,12 @@
       "duracao_s": 53.5,
       "criado_em": "2026-12-15T11:41:47-03:00",
       "tentativas": 0,
-      "media_id": null,
-      "permalink": null,
-      "publicado_em": null,
+      "media_id": "18154431805564257",
+      "permalink": "https://www.instagram.com/reel/Dg-TFiHNxrg/",
+      "publicado_em": "2026-12-15T12:01:58-03:00",
       "erro": null,
-      "obs": null
+      "obs": "publicado à mão",
+      "arquivos_apagados": "2026-12-15T12:02:59-03:00"
     }
   ]
 }
