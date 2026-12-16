@@ -571,7 +571,7 @@
       "id": "2026-12-16_12h00_fecha-ou-nao-fecha",
       "quando": "2026-12-16T12:00:00-03:00",
       "tipo": "reel",
-      "status": "publicando",
+      "status": "publicado",
       "video": "m/2026-12-16_12h00_fecha-ou-nao-fecha-37658a/reel.mp4",
       "capa": "m/2026-12-16_12h00_fecha-ou-nao-fecha-37658a/capa.jpg",
       "story": null,
@@ -583,11 +583,11 @@
       "duracao_s": 35.3,
       "criado_em": "2026-12-16T09:50:37-03:00",
       "tentativas": 1,
-      "media_id": null,
-      "permalink": null,
-      "publicado_em": null,
+      "media_id": "18143064850649817",
+      "permalink": "https://www.instagram.com/reel/DhAtU-ABbDw/",
+      "publicado_em": "2026-12-16T10:27:16-03:00",
       "erro": null,
-      "obs": null
+      "obs": "publicado na hora, a pedido do Leonardo (10h27); comentário postado"
     }
   ]
 }
