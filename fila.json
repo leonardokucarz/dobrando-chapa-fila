@@ -593,7 +593,7 @@
       "id": "2026-12-16_19h30_sem-tentativa-e-erro",
       "quando": "2026-12-16T19:30:00-03:00",
       "tipo": "reel",
-      "status": "publicando",
+      "status": "publicado",
       "video": "m/2026-12-16_19h30_sem-tentativa-e-erro-4d6a17/reel.mp4",
       "capa": "m/2026-12-16_19h30_sem-tentativa-e-erro-4d6a17/capa.jpg",
       "story": null,
@@ -605,11 +605,11 @@
       "duracao_s": 39.9,
       "criado_em": "2026-12-16T19:09:57-03:00",
       "tentativas": 1,
-      "media_id": null,
-      "permalink": null,
-      "publicado_em": null,
+      "media_id": "18122611028027138",
+      "permalink": "https://www.instagram.com/reel/DhBpasqOOuo/",
+      "publicado_em": "2026-12-16T19:12:51-03:00",
       "erro": null,
-      "obs": null
+      "obs": "publicado à mão"
     }
   ]
 }
