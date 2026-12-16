@@ -566,6 +566,28 @@
       "erro": null,
       "obs": "publicado à mão",
       "arquivos_apagados": "2026-12-15T12:02:59-03:00"
+    },
+    {
+      "id": "2026-12-16_12h00_fecha-ou-nao-fecha",
+      "quando": "2026-12-16T12:00:00-03:00",
+      "tipo": "reel",
+      "status": "aprovado",
+      "video": "m/2026-12-16_12h00_fecha-ou-nao-fecha-37658a/reel.mp4",
+      "capa": "m/2026-12-16_12h00_fecha-ou-nao-fecha-37658a/capa.jpg",
+      "story": null,
+      "legenda": "Essa peça fecha ou não fecha na dobradeira? Comenta aí antes de ver o final 👇\n\nPerfil C 80×80 com abas de 26 mm, chapa de 3 mm. Faltando só a última dobra, a aba pega no punção.\n\nAí o Simular do NiaBend achou sozinho a saída: uma dobra que não está no desenho. É a dobra de processo. Primeiro dobra a base a 135°, depois faz as outras. Com a base dobrada, a aba passa pelo punção. No fim, mais uma batida deixa a base plana de novo, e a peça fecha.\n\nResolvido na tela, não na máquina.\n\nE aí na sua oficina: você já usou dobra de processo pra fechar uma peça?\n\nExperimente grátis o NiaBend completo: niabend.com\n(para quem nunca assinou; cancele antes do fim do teste e não paga nada) · Windows 10 ou 11\n\n#dobradeira #dobradechapa #caldeiraria #metalurgica #niabend",
+      "comentario": "Quem falou \"não fecha\" acertou na ordem normal. Quem falou \"fecha\" acertou com a dobra de processo.\nMedidas do teste no NiaBend: perfil C 80×80×26, chapa de 3 mm, punção Euro C7 de 80° e V25. Na última dobra, a aba entra 10,81 mm no punção. Com a base dobrada a 135° antes e aberta de volta no fim, ela passa.\nO preço do truque: duas batidas a mais, e pode ficar uma marca no meio da base. Em peça aparente, faz um teste antes.\nO selo amarelo na lista quer dizer que passa perto, sem encostar. São valores do simulador para esse ferramental; simule com o seu.\nVocê fecharia essa peça de outro jeito?",
+      "sugestao_story": "Enquete: \"Perfil C 80×80×26, chapa de 3 mm. Fecha na dobradeira?\" → opções FECHA / NÃO FECHA.\nNo quadro seguinte: na ordem normal, a última aba pega no punção; com uma dobra de processo na base, ela passa. Link/chamada pro Reels.",
+      "trial": null,
+      "origem": "posts/2026-12-16_12h00_fecha-ou-nao-fecha",
+      "duracao_s": 35.3,
+      "criado_em": "2026-12-16T09:50:37-03:00",
+      "tentativas": 0,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "obs": null
     }
   ]
 }
