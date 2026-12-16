@@ -588,6 +588,28 @@
       "publicado_em": "2026-12-16T10:27:16-03:00",
       "erro": null,
       "obs": "publicado na hora, a pedido do Leonardo (10h27); comentário postado"
+    },
+    {
+      "id": "2026-12-16_19h30_sem-tentativa-e-erro",
+      "quando": "2026-12-16T19:30:00-03:00",
+      "tipo": "reel",
+      "status": "publicando",
+      "video": "m/2026-12-16_19h30_sem-tentativa-e-erro-4d6a17/reel.mp4",
+      "capa": "m/2026-12-16_19h30_sem-tentativa-e-erro-4d6a17/capa.jpg",
+      "story": null,
+      "legenda": "Ainda dobrando na tentativa e erro? Cada dobra errada custa chapa, tempo e máquina parada.\n\nNo NiaBend, você acerta a peça na tela antes de ir pra dobradeira:\n\n1. Desenha no CAD 2D com restrições. Mudou uma cota, o desenho inteiro se ajusta.\n2. Ou importa a peça em STEP, e ele reconhece cada dobra.\n3. Planifica na hora, com o comprimento desenvolvido calculado pro seu ferramental.\n4. Simula dobra por dobra. Se a sequência bate, ele acha a melhor ordem.\n5. Exporta o programa da máquina, o relatório da sequência e o planificado em DXF.\n\nO programa sai direto para os comandos ESA e NiaBend 1.0. Nas outras máquinas, você usa o relatório da sequência.\n\nE aí na sua oficina: quantas peças você perde até acertar a sequência? Comenta aí 👇\n\nExperimente grátis: niabend.com\n(para quem nunca assinou; cancele antes do fim do teste e não paga nada) · Windows 10 ou 11\n\n#dobradeira #dobradechapa #caldeiraria #metalurgica #niabend",
+      "comentario": "Qual peça mais te fez perder chapa até acertar a sequência? Conta aqui a espessura e onde ela batia.\nA da simulação é um perfil C de 100×60×25, chapa de 2 mm, com punção Euro C7 de 80° e multi-V 85×85.\nO programa sai direto para ESA e NiaBend 1.0. Se a sua dobradeira usa outro comando, você usa o relatório da sequência.",
+      "sugestao_story": "Enquete: \"Você ainda acerta a sequência de dobra na tentativa e erro?\" → opções SIM, NA CHAPA / NÃO, SIMULO ANTES.\nNo quadro seguinte: a mesma peça em duas ordens, uma bate no porta-punção e a outra passa. Link/chamada pro Reels.",
+      "trial": null,
+      "origem": "posts/2026-12-16_19h30_sem-tentativa-e-erro",
+      "duracao_s": 39.9,
+      "criado_em": "2026-12-16T19:09:57-03:00",
+      "tentativas": 1,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "obs": null
     }
   ]
 }
