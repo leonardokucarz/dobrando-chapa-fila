@@ -615,7 +615,7 @@
       "id": "2026-12-24_19h30_encaixe-uma-aba",
       "quando": "2026-12-24T19:30:00-03:00",
       "tipo": "reel",
-      "status": "publicando",
+      "status": "publicado",
       "video": "m/2026-12-24_19h30_encaixe-uma-aba-b86a73/reel.mp4",
       "capa": "m/2026-12-24_19h30_encaixe-uma-aba-b86a73/capa.jpg",
       "story": null,
@@ -627,11 +627,11 @@
       "duracao_s": 52.5,
       "criado_em": "2026-12-24T11:02:58-03:00",
       "tentativas": 1,
-      "media_id": null,
+      "media_id": "17918341038596707",
       "permalink": null,
-      "publicado_em": null,
+      "publicado_em": "2026-12-24T11:05:53-03:00",
       "erro": null,
-      "obs": null
+      "obs": "publicado à mão"
     }
   ]
 }
