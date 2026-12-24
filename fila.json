@@ -572,8 +572,8 @@
       "quando": "2026-12-16T12:00:00-03:00",
       "tipo": "reel",
       "status": "publicado",
-      "video": "m/2026-12-16_12h00_fecha-ou-nao-fecha-37658a/reel.mp4",
-      "capa": "m/2026-12-16_12h00_fecha-ou-nao-fecha-37658a/capa.jpg",
+      "video": null,
+      "capa": null,
       "story": null,
       "legenda": "Essa peça fecha ou não fecha na dobradeira? Comenta aí antes de ver o final 👇\n\nPerfil C 80×80 com abas de 26 mm, chapa de 3 mm. Faltando só a última dobra, a aba pega no punção.\n\nAí o Simular do NiaBend achou sozinho a saída: uma dobra que não está no desenho. É a dobra de processo. Primeiro dobra a base a 135°, depois faz as outras. Com a base dobrada, a aba passa pelo punção. No fim, mais uma batida deixa a base plana de novo, e a peça fecha.\n\nResolvido na tela, não na máquina.\n\nE aí na sua oficina: você já usou dobra de processo pra fechar uma peça?\n\nExperimente grátis o NiaBend completo: niabend.com\n(para quem nunca assinou; cancele antes do fim do teste e não paga nada) · Windows 10 ou 11\n\n#dobradeira #dobradechapa #caldeiraria #metalurgica #niabend",
       "comentario": "Quem falou \"não fecha\" acertou na ordem normal. Quem falou \"fecha\" acertou com a dobra de processo.\nMedidas do teste no NiaBend: perfil C 80×80×26, chapa de 3 mm, punção Euro C7 de 80° e V25. Na última dobra, a aba entra 10,81 mm no punção. Com a base dobrada a 135° antes e aberta de volta no fim, ela passa.\nO preço do truque: duas batidas a mais, e pode ficar uma marca no meio da base. Em peça aparente, faz um teste antes.\nO selo amarelo na lista quer dizer que passa perto, sem encostar. São valores do simulador para esse ferramental; simule com o seu.\nVocê fecharia essa peça de outro jeito?",
@@ -587,15 +587,16 @@
       "permalink": "https://www.instagram.com/reel/DhAtU-ABbDw/",
       "publicado_em": "2026-12-16T10:27:16-03:00",
       "erro": null,
-      "obs": "publicado na hora, a pedido do Leonardo (10h27); comentário postado"
+      "obs": "publicado na hora, a pedido do Leonardo (10h27); comentário postado",
+      "arquivos_apagados": "2026-12-24T11:06:24-03:00"
     },
     {
       "id": "2026-12-16_19h30_sem-tentativa-e-erro",
       "quando": "2026-12-16T19:30:00-03:00",
       "tipo": "reel",
       "status": "publicado",
-      "video": "m/2026-12-16_19h30_sem-tentativa-e-erro-4d6a17/reel.mp4",
-      "capa": "m/2026-12-16_19h30_sem-tentativa-e-erro-4d6a17/capa.jpg",
+      "video": null,
+      "capa": null,
       "story": null,
       "legenda": "Ainda dobrando na tentativa e erro? Cada dobra errada custa chapa, tempo e máquina parada.\n\nNo NiaBend, você acerta a peça na tela antes de ir pra dobradeira:\n\n1. Desenha no CAD 2D com restrições. Mudou uma cota, o desenho inteiro se ajusta.\n2. Ou importa a peça em STEP, e ele reconhece cada dobra.\n3. Planifica na hora, com o comprimento desenvolvido calculado pro seu ferramental.\n4. Simula dobra por dobra. Se a sequência bate, ele acha a melhor ordem.\n5. Exporta o programa da máquina, o relatório da sequência e o planificado em DXF.\n\nO programa sai direto para os comandos ESA e NiaBend 1.0. Nas outras máquinas, você usa o relatório da sequência.\n\nE aí na sua oficina: quantas peças você perde até acertar a sequência? Comenta aí 👇\n\nExperimente grátis: niabend.com\n(para quem nunca assinou; cancele antes do fim do teste e não paga nada) · Windows 10 ou 11\n\n#dobradeira #dobradechapa #caldeiraria #metalurgica #niabend",
       "comentario": "Qual peça mais te fez perder chapa até acertar a sequência? Conta aqui a espessura e onde ela batia.\nA da simulação é um perfil C de 100×60×25, chapa de 2 mm, com punção Euro C7 de 80° e multi-V 85×85.\nO programa sai direto para ESA e NiaBend 1.0. Se a sua dobradeira usa outro comando, você usa o relatório da sequência.",
@@ -609,15 +610,16 @@
       "permalink": "https://www.instagram.com/reel/DhBpasqOOuo/",
       "publicado_em": "2026-12-16T19:12:51-03:00",
       "erro": null,
-      "obs": "publicado à mão"
+      "obs": "publicado à mão",
+      "arquivos_apagados": "2026-12-24T11:06:24-03:00"
     },
     {
       "id": "2026-12-24_19h30_encaixe-uma-aba",
       "quando": "2026-12-24T19:30:00-03:00",
       "tipo": "reel",
       "status": "publicado",
-      "video": "m/2026-12-24_19h30_encaixe-uma-aba-b86a73/reel.mp4",
-      "capa": "m/2026-12-24_19h30_encaixe-uma-aba-b86a73/capa.jpg",
+      "video": null,
+      "capa": null,
       "story": null,
       "legenda": "Vai fazer encaixe em peça dobrada? Encaixa só uma aba.\n\nO rasgo na chapa e o ressalto na aba deixam a peça no lugar certo sem ficar medindo. Isso ajuda na montagem e ajuda mais ainda quando a peça vai pra solda depois da dobra. Bem posicionado, o encaixe também pode deixar o produto mais resistente.\n\nO problema começa quando você tenta encaixar as duas abas. Toda dobra tem tolerância, e o vão entre as abas recebe a variação das duas dobras. Um ressalto entra no rasgo, o outro para em cima da chapa, e a peça não monta.\n\nNa hora de projetar:\n• altura da aba: cota fechada, o encosto controla\n• vão entre as abas: cota aberta, recebe a variação das dobras\n• rasgo e ressalto justos em uma aba só\n• a outra aba fica livre, apoiada na chapa\n• deixe folga no rasgo e teste no seu corte\n\nNo exemplo do vídeo: chapa de 2 mm, ressalto de 24 × 2,2 mm, rasgo de 24,2 × 2,35 mm e chapa de baixo de 3 mm. A variação de ±1,5 mm no vão é um exemplo.\n\nSalva pra consultar e manda pra quem projeta peça dobrada.\n\nVocê já pegou um projeto com encaixe que não montava?\n\n#dobradeira #dobradechapa #metalurgia #caldeiraria #projetomecanico",
       "comentario": "Precisa mesmo de ressalto nas duas abas? Então deixa um rasgo justo, que posiciona a peça, e o outro mais largo, com folga pelo menos do tamanho da variação do vão. Se o vão pode variar 1,5 mm pra cada lado, o segundo rasgo precisa dessa folga dos dois lados do ressalto. Outra dica: chanfra os cantos do ressalto, que ele entra bem mais fácil. E deixa o ressalto um pouco menor que a espessura da chapa de baixo, pra não sobrar ponta do outro lado. Quanto de folga você costuma deixar no rasgo?",
@@ -628,10 +630,11 @@
       "criado_em": "2026-12-24T11:02:58-03:00",
       "tentativas": 1,
       "media_id": "17918341038596707",
-      "permalink": null,
-      "publicado_em": "2026-12-24T11:05:53-03:00",
+      "permalink": "https://www.instagram.com/reel/DhVYDSDg-uA/",
+      "publicado_em": "2026-12-24T11:06:23-03:00",
       "erro": null,
-      "obs": "publicado à mão"
+      "obs": "publicado à mão",
+      "arquivos_apagados": "2026-12-24T11:06:24-03:00"
     }
   ]
 }
