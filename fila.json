@@ -610,6 +610,28 @@
       "publicado_em": "2026-12-16T19:12:51-03:00",
       "erro": null,
       "obs": "publicado à mão"
+    },
+    {
+      "id": "2026-12-24_19h30_encaixe-uma-aba",
+      "quando": "2026-12-24T19:30:00-03:00",
+      "tipo": "reel",
+      "status": "publicando",
+      "video": "m/2026-12-24_19h30_encaixe-uma-aba-b86a73/reel.mp4",
+      "capa": "m/2026-12-24_19h30_encaixe-uma-aba-b86a73/capa.jpg",
+      "story": null,
+      "legenda": "Vai fazer encaixe em peça dobrada? Encaixa só uma aba.\n\nO rasgo na chapa e o ressalto na aba deixam a peça no lugar certo sem ficar medindo. Isso ajuda na montagem e ajuda mais ainda quando a peça vai pra solda depois da dobra. Bem posicionado, o encaixe também pode deixar o produto mais resistente.\n\nO problema começa quando você tenta encaixar as duas abas. Toda dobra tem tolerância, e o vão entre as abas recebe a variação das duas dobras. Um ressalto entra no rasgo, o outro para em cima da chapa, e a peça não monta.\n\nNa hora de projetar:\n• altura da aba: cota fechada, o encosto controla\n• vão entre as abas: cota aberta, recebe a variação das dobras\n• rasgo e ressalto justos em uma aba só\n• a outra aba fica livre, apoiada na chapa\n• deixe folga no rasgo e teste no seu corte\n\nNo exemplo do vídeo: chapa de 2 mm, ressalto de 24 × 2,2 mm, rasgo de 24,2 × 2,35 mm e chapa de baixo de 3 mm. A variação de ±1,5 mm no vão é um exemplo.\n\nSalva pra consultar e manda pra quem projeta peça dobrada.\n\nVocê já pegou um projeto com encaixe que não montava?\n\n#dobradeira #dobradechapa #metalurgia #caldeiraria #projetomecanico",
+      "comentario": "Precisa mesmo de ressalto nas duas abas? Então deixa um rasgo justo, que posiciona a peça, e o outro mais largo, com folga pelo menos do tamanho da variação do vão. Se o vão pode variar 1,5 mm pra cada lado, o segundo rasgo precisa dessa folga dos dois lados do ressalto. Outra dica: chanfra os cantos do ressalto, que ele entra bem mais fácil. E deixa o ressalto um pouco menor que a espessura da chapa de baixo, pra não sobrar ponta do outro lado. Quanto de folga você costuma deixar no rasgo?",
+      "sugestao_story": "Enquete: \"Encaixe em peça dobrada: em quantas abas?\" → opções SÓ EM 1 / NAS 2.\nNo quadro seguinte: com ressalto nas duas abas, a variação das dobras faz um entrar e o outro parar em cima da chapa. Encaixe justo em uma aba só. Link/chamada pro Reels.",
+      "trial": null,
+      "origem": "posts/2026-12-24_19h30_encaixe-uma-aba",
+      "duracao_s": 52.5,
+      "criado_em": "2026-12-24T11:02:58-03:00",
+      "tentativas": 1,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "obs": null
     }
   ]
 }
