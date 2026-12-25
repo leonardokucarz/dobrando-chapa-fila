@@ -635,6 +635,28 @@
       "erro": null,
       "obs": "publicado à mão",
       "arquivos_apagados": "2026-12-24T11:06:24-03:00"
+    },
+    {
+      "id": "2026-12-29_12h00_aba-menos-espessura",
+      "quando": "2026-12-29T12:00:00-03:00",
+      "tipo": "reel",
+      "status": "aprovado",
+      "video": "m/2026-12-29_12h00_aba-menos-espessura-c6bcec/reel.mp4",
+      "capa": "m/2026-12-29_12h00_aba-menos-espessura-c6bcec/capa.jpg",
+      "story": null,
+      "legenda": "Precisa dobrar uma aba de 50 mm e não tem o planificado? Usa a regra de ouro da oficina.\n\nPosição do risco = aba − espessura.\n\nNuma chapa de 3 mm: 50 − 3 = 47 mm. Risca a 47 da borda, alinha o risco com a ponta do punção e dobra. A aba fica praticamente com 50 por fora.\n\nE em peça com mais dobras? A regra também vale, só que cada dobra desconta uma espessura de cada lado. No U de 50 × 100 × 50:\n• abas: 50 − 3 = 47\n• base: 100 − 3 − 3 = 94\n• chapa aberta: 47 + 94 + 47 = 188 mm\n\nQuando usar: serviço rápido, dobra de 90° e tolerância maior.\nQuando não usar: medida apertada ou raio interno bem maior que a espessura. Aí, calcula o planificado ou faz uma peça de teste.\n\nNo vídeo, o exemplo é chapa de 3 mm em V25: a conta completa dá 49,87 mm, por isso a regra funciona tão bem.\n\nSalva pra usar na oficina e manda pra quem vive sem o planificado na mão.\n\nQual regra de cabeça você usa aí?\n\n#dobradeira #dobradechapa #metalurgia #caldeiraria #chaparia",
+      "comentario": "Por que funciona? Na dobra de 90°, com raio interno perto da espessura, cada lado da dobra \"gasta\" mais ou menos uma espessura. No exemplo do vídeo, chapa de 3 mm em V25, dá uns 2,87 mm de cada lado. Se o V for bem maior, o raio cresce e o desconto aumenta. Por isso, em peça de precisão, vale calcular ou testar antes. Você risca a peça ou já vai direto no encosto?",
+      "sugestao_story": "Enquete: \"Aba de 50 em chapa de 3 mm: riscar em quanto?\" → opções 50 / 47 / 44.\nNo quadro seguinte: 50 − 3 = 47. Chamada pro Reels.",
+      "trial": null,
+      "origem": "posts/2026-12-29_12h00_aba-menos-espessura",
+      "duracao_s": 50.0,
+      "criado_em": "2026-12-25T10:17:23-03:00",
+      "tentativas": 0,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "obs": null
     }
   ]
 }
