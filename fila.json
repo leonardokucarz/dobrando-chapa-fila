@@ -657,6 +657,28 @@
       "publicado_em": null,
       "erro": null,
       "obs": null
+    },
+    {
+      "id": "2027-01-01_12h00_mesmo-peso-14x",
+      "quando": "2027-01-01T12:00:00-03:00",
+      "tipo": "reel",
+      "status": "aprovado",
+      "video": "m/2027-01-01_12h00_mesmo-peso-14x-331e12/reel.mp4",
+      "capa": "m/2027-01-01_12h00_mesmo-peso-14x-331e12/capa.jpg",
+      "story": null,
+      "legenda": "Mesma chapa, mesmo peso. Uma enverga, a outra nem se mexe. O que mudou? Só a dobra.\n\nA conta do vídeo, com uma tira de 188 × 3 mm, vão de 1 m e 20 kg no meio (4,4 kg de chapa nos dois casos):\n• plana: enverga uns 54 mm\n• dobrada em U de 50 × 100 × 50: uns 0,2 mm, e cerca de 14 vezes mais resistente à flexão\n\nÉ por isso que a dobra é um dos principais processos na fabricação de estruturas metálicas: muita resistência, com pouco peso e baixo custo.\n\nE cada perfil tem a sua finalidade:\n• estrutura: perfil U, cantoneira, cartola\n• acabamento: pingadeira, rufo, moldura\n\nE no custo?\n• perfil padrão, em grande volume: a perfiladeira ganha\n• peça sob medida, em lote pequeno ou médio: é difícil bater a dobradeira\n\nSalva esse vídeo e comenta: qual perfil você mais dobra?\n\n#dobradeira #dobradechapa #metalurgia #estruturametalica #serralheria",
+      "comentario": "Por que muda tanto? Na flexão, o que mais conta é a altura da peça, não só a quantidade de material. Dobrando as abas, a mesma chapa passa de 3 mm para 50 mm de altura. A conta é de flexão, com o aço ainda na fase elástica. Perfil muito fino pode flambar antes disso, então estrutura de verdade pede cálculo de quem é da área. Qual perfil você mais dobra aí?",
+      "sugestao_story": "Enquete: \"Mesma chapa, mesmo peso: a dobrada aguenta quanto a mais?\" → opções 2× / 5× / 14×.\nNo quadro seguinte: 14×. Chamada pro Reels.",
+      "trial": null,
+      "origem": "posts/2027-01-01_12h00_mesmo-peso-14x",
+      "duracao_s": 52.5,
+      "criado_em": "2026-12-26T13:26:01-03:00",
+      "tentativas": 0,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "obs": null
     }
   ]
 }
