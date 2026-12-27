@@ -640,7 +640,7 @@
       "id": "2026-12-27_15h00_dobradeira-hidraulica",
       "quando": "2026-12-27T15:00:00-03:00",
       "tipo": "reel",
-      "status": "aguardando_ok",
+      "status": "publicado",
       "video": "m/2026-12-27_15h00_dobradeira-hidraulica-7bd6fb/reel.mp4",
       "capa": "m/2026-12-27_15h00_dobradeira-hidraulica-7bd6fb/capa.jpg",
       "story": null,
@@ -652,11 +652,11 @@
       "duracao_s": 33.1,
       "criado_em": "2026-12-27T14:45:32-03:00",
       "tentativas": 0,
-      "media_id": null,
+      "media_id": "18120074057122944",
       "permalink": null,
-      "publicado_em": null,
+      "publicado_em": "2026-12-27T14:48:24-03:00",
       "erro": null,
-      "obs": null
+      "obs": "publicado à mão"
     },
     {
       "id": "2026-12-29_12h00_aba-menos-espessura",
