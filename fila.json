@@ -637,6 +637,28 @@
       "arquivos_apagados": "2026-12-24T11:06:24-03:00"
     },
     {
+      "id": "2026-12-27_15h00_dobradeira-hidraulica",
+      "quando": "2026-12-27T15:00:00-03:00",
+      "tipo": "reel",
+      "status": "aguardando_ok",
+      "video": "m/2026-12-27_15h00_dobradeira-hidraulica-7bd6fb/reel.mp4",
+      "capa": "m/2026-12-27_15h00_dobradeira-hidraulica-7bd6fb/capa.jpg",
+      "story": null,
+      "legenda": "Você pisa no pedal e ela desce. Mas o que acontece dentro da dobradeira nessa hora?\n\nAbrimos a máquina pra mostrar o caminho do óleo:\n\n1. O motor gira a bomba, que fica mergulhada no tanque e empurra o óleo pro bloco de válvulas.\n2. Na válvula proporcional, a bobina puxa o núcleo, que empurra o carretel. Poucos milímetros decidem pra qual lado o óleo vai.\n3. Na descida rápida, o avental desce pelo próprio peso e a válvula de pré-enchimento abre: o cilindro se enche com óleo que vem direto do tanque.\n4. Perto da chapa, o pré-enchimento fecha e a pressão sobe em cima do êmbolo. É aí que aparece a força pra dobrar.\n5. Na volta, a pressão passa pra parte de baixo do êmbolo e levanta o avental.\n\nNo vídeo: vermelho é óleo com pressão, azul é sucção e retorno, amarelo é peça cortada.\n\nEm muitas dobradeiras CNC, cada cilindro tem a sua válvula e a sua régua. É assim que o comando mantém os dois lados descendo juntos.\n\nA animação é ilustrativa: o circuito muda conforme o fabricante e o modelo.\n\nSalva pra rever com calma e manda pra quem opera ou faz manutenção em dobradeira.\n\nQual parte da máquina você quer ver aberta no próximo?\n\n#dobradeira #dobradechapa #hidraulica #manutencaoindustrial #metalurgia",
+      "comentario": "Repara no instante em que a descida rápida vira descida lenta: o pré-enchimento fecha e só então a pressão sobe. Se essa válvula não veda direito, o óleo volta pro tanque e a máquina pode demorar pra pegar força ou nem chegar nela. E cuidado: óleo nessa pressão fura a pele. Nunca solte conexão com o circuito pressurizado, manutenção é com quem é treinado. Sua máquina já deu problema no hidráulico? O que era?",
+      "sugestao_story": "Enquete: \"Quem dá a força na dobradeira na hora de dobrar?\" → opções MOTOR / ÓLEO SOB PRESSÃO.\nNo quadro seguinte: o motor gira a bomba, mas quem empurra o êmbolo é o óleo sob pressão. Chamada pro Reels.",
+      "trial": null,
+      "origem": "posts/2026-12-27_dobradeira-hidraulica",
+      "duracao_s": 33.1,
+      "criado_em": "2026-12-27T14:45:32-03:00",
+      "tentativas": 0,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "obs": null
+    },
+    {
       "id": "2026-12-29_12h00_aba-menos-espessura",
       "quando": "2026-12-29T12:00:00-03:00",
       "tipo": "reel",
